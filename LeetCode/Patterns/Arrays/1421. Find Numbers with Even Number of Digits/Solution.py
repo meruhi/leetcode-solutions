@@ -5,5 +5,6 @@ class Solution(object):
         for num in nums:
             digit = len(str(nums))
             if digit % 2 == 0 :
-                count+1
+                count += 1
+
         return count
