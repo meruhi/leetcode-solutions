@@ -8,8 +8,8 @@
 Array, Math
 
 ### 🚀 Performance
-- **Runtime:** 3 ms
-- **Memory:** 12.2 MB
+- **Runtime:** 1 ms
+- **Memory:** 12.3 MB
 
 ---
 
