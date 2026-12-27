@@ -3,7 +3,7 @@ class Solution(object):
         count = 0
         
         for num in nums:
-            digit = len(str(nums))
+            digit = len(str(num))
             if digit % 2 == 0 :
                 count += 1
 
